@@ -1,0 +1,15 @@
+# node
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# local config / secrets
+.env
+
+# outputs / local data
+products.jsonl
+products.csv
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
